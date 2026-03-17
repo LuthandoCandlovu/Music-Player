@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="player">
+        <div class="details">
+            <div class="now-playing">PLAYING NOW</div>
+            <div class="song-name">Song Title</div>
+            <div class="artist-name">Artist Name</div>
+        </div>
+
+        <div class="progress-container">
+            <input type="range" id="progress" class="progress" value="0" min="0" max="100">
+            <div class="time">
+                <span id="current-time">0:00</span> / <span id="duration">0:00</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="prev" class="control-btn">?</button>
+            <button id="play" class="control-btn play">?</button>
+            <button id="next" class="control-btn">?</button>
+        </div>
+
+        <div class="volume-container">
+            <label for="volume">??</label>
+            <input type="range" id="volume" class="volume" min="0" max="1" step="0.01" value="0.5">
+        </div>
+
+        <div class="playlist">
+            <h3>Playlist</h3>
+            <ul id="playlist-items"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
